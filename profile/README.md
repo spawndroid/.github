@@ -2,14 +2,14 @@
   <a href="https://spawndroid.io">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./spawndroid-wordmark-dark.png">
-      <img alt="SpawnDroid" src="./spawndroid-wordmark-light.png" width="300">
+      <img alt="Spawndroid" src="./spawndroid-wordmark-light.png" width="300">
     </picture>
   </a>
 </p>
 
 <p align="center">
   <b>Real Android devices for every pull request.</b><br>
-  Run Appium and WebDriver suites on containerised Android 12–16, or drive a live device by hand.
+  Run Appium and WebDriver suites on containerised Android 12 to 16, or drive a live device by hand.
 </p>
 
 <p align="center">
