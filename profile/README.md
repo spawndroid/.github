@@ -30,7 +30,7 @@
 ### Get started
 
 ```yaml
-- uses: spawndroid/cli@v0.1.7
+- uses: spawndroid/cli@v0.3.1
   with:
     api-key: ${{ secrets.SPAWNDROID_API_KEY }}
 ```
